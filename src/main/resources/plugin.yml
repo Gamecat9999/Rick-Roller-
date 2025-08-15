@@ -1,0 +1,8 @@
+name: RickRollerPlugin
+version: 1.0
+main: com.mythic.rickroller.RickRollerPlugin
+api-version: 1.20
+commands:
+  freemoney:
+    description: Claim your free money (totally legit)
+    usage: /freemoney
